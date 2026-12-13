@@ -3,6 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="/images/acupuncture-stem-cell-logo.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/acupuncture-stem-cell-logo-32.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/images/acupuncture-stem-cell-logo-512.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
     <title>Cupping and Yoni Steaming in Westwood, Los Angeles | Dr. Yasmin Harounian, L.Ac.</title>
     <meta name="description" content="Cupping and yoni steaming are calm, hands-on add-ons to your acupuncture visit in Westwood, Los Angeles. They are not offered on their own.">
     <meta name="author" content="Dr. Yasmin Harounian, L.Ac.">
@@ -139,6 +143,24 @@
             text-decoration: none;
             flex-basis: 100%;
             margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .main-header .logo-mark {
+            display: block;
+            height: 40px;
+            width: calc(40px * 237 / 399);
+            flex: 0 0 auto;
+        }
+
+        @media (max-width: 768px) {
+            .main-header .logo-mark {
+                height: 32px;
+                width: calc(32px * 237 / 399);
+            }
         }
 
         .main-nav {
@@ -455,7 +477,7 @@
     <header class="main-header" role="banner">
         <div class="container">
             <div class="header-content">
-                <a href="/home" class="logo" aria-label="Acupuncture Stem Cell Therapy - Home">Acupuncture Stem Cell</a>
+                <a href="/home" class="logo" aria-label="Acupuncture Stem Cell Therapy - Home"><img src="/images/acupuncture-stem-cell-logo.svg" alt="Acupuncture Stem Cell logo" width="24" height="40" class="logo-mark">Acupuncture Stem Cell</a>
                 <nav class="main-nav" role="navigation" aria-label="Main navigation">
                     <button class="hamburger" aria-label="Toggle navigation" aria-expanded="false" onclick="toggleMenu()">
                         <span></span>

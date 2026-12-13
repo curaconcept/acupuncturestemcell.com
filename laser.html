@@ -3,6 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="/images/acupuncture-stem-cell-logo.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/acupuncture-stem-cell-logo-32.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/images/acupuncture-stem-cell-logo-512.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
     <title>Laser Acupuncture Los Angeles | Needle-less Treatment, Pain Relief | Dr. Yasmin Harounian, L.Ac.</title>
     <meta name="description" content="Needle-less laser acupuncture treatment in Los Angeles by Dr. Yasmin Harounian, L.Ac. Advanced laser therapy for pain relief, inflammation reduction, and cell regeneration. Safe and painless alternative to traditional acupuncture.">
     <meta name="keywords" content="laser acupuncture los angeles, Dr. Yasmin Harounian, L.Ac., needle-less acupuncture, laser therapy, pain relief laser, inflammation reduction, cell regeneration, red light therapy">
@@ -30,6 +34,8 @@
         "@context": "https://schema.org",
         "@type": "MedicalBusiness",
         "name": "Acupuncture Stem Cell Therapy",
+        "logo": "https://acupuncturestemcell.com/images/acupuncture-stem-cell-logo-512.png",
+        "image": "https://acupuncturestemcell.com/images/acupuncture-stem-cell-logo-512.png",
         "description": "Expert laser acupuncture and needle-less therapy services in Los Angeles. Licensed practitioner Dr. Yasmin Harounian, L.Ac. provides advanced laser therapy for pain relief and cell regeneration.",
         "url": "https://acupuncturestemcell.com",
         "telephone": "+1-310-739-5866",
@@ -223,6 +229,24 @@
             text-decoration: none;
             flex-basis: 100%;
             margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .main-header .logo-mark {
+            display: block;
+            height: 40px;
+            width: calc(40px * 237 / 399);
+            flex: 0 0 auto;
+        }
+
+        @media (max-width: 768px) {
+            .main-header .logo-mark {
+                height: 32px;
+                width: calc(32px * 237 / 399);
+            }
         }
 
         .main-nav {
@@ -502,7 +526,7 @@
     <header class="main-header" role="banner">
         <div class="container">
             <div class="header-content">
-                <a href="/home" class="logo" aria-label="Acupuncture Stem Cell Therapy - Home">Acupuncture Stem Cell</a>
+                <a href="/home" class="logo" aria-label="Acupuncture Stem Cell Therapy - Home"><img src="/images/acupuncture-stem-cell-logo.svg" alt="Acupuncture Stem Cell logo" width="24" height="40" class="logo-mark">Acupuncture Stem Cell</a>
                 <nav class="main-nav" role="navigation" aria-label="Main navigation">
                     <button class="hamburger" aria-label="Toggle navigation" aria-expanded="false" onclick="toggleMenu()">
                         <span></span>
