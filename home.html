@@ -3,6 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="/images/acupuncture-stem-cell-logo.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/acupuncture-stem-cell-logo-32.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/images/acupuncture-stem-cell-logo-512.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
     <title>Acupuncture Stem Cell Los Angeles | Dr. Yasmin Harounian, L.Ac.</title>
     <meta name="description" content="Expert acupuncture in Los Angeles. Dr. Yasmin Harounian, L.Ac. provides acupuncture, cupping therapy, and Meditation Upgrades. House calls available. Licensed practitioner serving Westwood and greater LA.">
     <meta name="keywords" content="acupuncture los angeles, cupping therapy, Meditation Upgrades, Dr. Yasmin Harounian, L.Ac., westwood acupuncture, house calls acupuncture">
@@ -30,6 +34,8 @@
         "@context": "https://schema.org",
         "@type": "MedicalBusiness",
         "name": "Acupuncture Stem Cell",
+        "logo": "https://acupuncturestemcell.com/images/acupuncture-stem-cell-logo-512.png",
+        "image": "https://acupuncturestemcell.com/images/acupuncture-stem-cell-logo-512.png",
         "alternateName": "Dr. Yasmin Harounian, L.Ac. Acupuncture",
         "description": "Expert acupuncture services in Los Angeles. Licensed practitioner Dr. Yasmin Harounian, L.Ac. provides acupuncture, cupping therapy, Meditation Upgrades, and electroacupuncture with house call availability.",
         "url": "https://acupuncturestemcell.com",
@@ -245,6 +251,24 @@
             text-decoration: none;
             flex-basis: 100%;
             margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .main-header .logo-mark {
+            display: block;
+            height: 40px;
+            width: calc(40px * 237 / 399);
+            flex: 0 0 auto;
+        }
+
+        @media (max-width: 768px) {
+            .main-header .logo-mark {
+                height: 32px;
+                width: calc(32px * 237 / 399);
+            }
         }
 
         .main-nav {
@@ -799,7 +823,7 @@
     <header class="main-header" role="banner">
         <div class="container">
             <div class="header-content">
-                <a href="/home" class="logo" aria-label="Acupuncture Stem Cell Therapy - Home">Acupuncture Stem Cell</a>
+                <a href="/home" class="logo" aria-label="Acupuncture Stem Cell Therapy - Home"><img src="/images/acupuncture-stem-cell-logo.svg" alt="Acupuncture Stem Cell logo" width="24" height="40" class="logo-mark">Acupuncture Stem Cell</a>
                 <nav class="main-nav" role="navigation" aria-label="Main navigation">
                     <button class="hamburger" aria-label="Toggle navigation" aria-expanded="false" onclick="toggleMenu()">
                         <span></span>
@@ -817,6 +841,7 @@
                                 <a href="yoni-steaming.html" role="menuitem">Yoni Steaming</a>
                                 <a href="concioustherpy" role="menuitem">Meditation Upgrades</a>
                                 <a href="laser" role="menuitem">Laser Therapy</a>
+                                <a href="detox.html" role="menuitem">Detox, Nutrition and Herbology</a>
                             </div>
                         </li>
                         <li><a href="Aboutus">About Us</a></li>
@@ -903,6 +928,15 @@
                         </div>
                         <span class="show-more" onclick="toggleDetails(this)" role="button" tabindex="0" onkeypress="if(event.key==='Enter') toggleDetails(this)">+ Show More</span>
                     </div>
+                    <div class="service-item">
+                        <img src="images/holistic-healing-environment-westwood.webp" alt="Detox support session at our Westwood office" title="Detox support session at our Westwood office" loading="lazy">
+                        <h3>Detox, Nutrition and Herbology</h3>
+                        <p>Detox support with Dr. Yasmin Harounian, L.Ac. is a gentle, whole-body approach, which may include acupuncture and cupping. <a href="detox.html">Learn more about Detox</a>.</p>
+                        <div class="details">
+                            <p>You talk with Dr. Yasmin Harounian, L.Ac. first about how you have been feeling. The session is calm and unhurried. Experiences vary.</p>
+                        </div>
+                        <span class="show-more" onclick="toggleDetails(this)" role="button" tabindex="0" onkeypress="if(event.key==='Enter') toggleDetails(this)">+ Show More</span>
+                    </div>
                 </div>
             </div>
         </section>
@@ -954,6 +988,7 @@
                     <a href="cupping" class="service-link">Cupping Therapy</a>
                     <a href="concioustherpy" class="service-link">Meditation Upgrades</a>
                     <a href="laser" class="service-link">Laser Therapy</a>
+                    <a href="detox.html" class="service-link">Detox</a>
                 </div>
             </div>
         </section>
