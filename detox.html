@@ -70,22 +70,6 @@
                     "@type": "Offer",
                     "itemOffered": {
                         "@type": "Service",
-                        "name": "Parasite cleanse support",
-                        "description": "A gentle, individualized cleanse with Dr. Yasmin Harounian, L.Ac., often paired with acupuncture and cupping, to support your body's natural processes."
-                    }
-                },
-                {
-                    "@type": "Offer",
-                    "itemOffered": {
-                        "@type": "Service",
-                        "name": "Candida cleanse support",
-                        "description": "A calm, individualized cleanse guided by Dr. Yasmin Harounian, L.Ac. for cleansing the body, often with acupuncture and cupping."
-                    }
-                },
-                {
-                    "@type": "Offer",
-                    "itemOffered": {
-                        "@type": "Service",
                         "name": "Mold cleanse support",
                         "description": "A gentle cleanse paced with Dr. Yasmin Harounian, L.Ac., often paired with acupuncture and cupping, to support your body's natural processes."
                     }
@@ -102,8 +86,32 @@
                     "@type": "Offer",
                     "itemOffered": {
                         "@type": "Service",
+                        "name": "Heavy Metal Detox",
+                        "description": "A gentle, individualized cleanse that starts with acupuncture and may include cupping, to support the body's natural processes."
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Candida Cleanse",
+                        "description": "Candida cleanse support is a gentle, individualized cleanse with Dr. Yasmin Harounian, L.Ac. It starts with acupuncture and may include cupping and Nutritional Guidance, to support your body's natural balance and more comfortable digestion."
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Parasite Cleanse",
+                        "description": "Parasite cleanse support is a gentle, individualized cleanse with Dr. Yasmin Harounian, L.Ac. It starts with acupuncture and may include cupping and Nutritional Guidance, to support your body's natural processes and more comfortable digestion."
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
                         "name": "Nutritional Guidance",
-                        "description": "Simple, everyday ideas about food and eating habits that fit alongside acupuncture care. The guidance is general and practical."
+                        "description": "Food and eating habit guidance that fits alongside acupuncture care, specific to what each person needs."
                     }
                 },
                 {
@@ -389,8 +397,36 @@
             color: var(--primary-green);
         }
 
-        .detox-text-container h3:first-child {
+        .detox-text-container h3:first-child,
+        .cleanse-item:first-child h3 {
             margin-top: 0;
+        }
+
+        .cleanse-item + .cleanse-item {
+            margin-top: 8px;
+        }
+
+        .cleanse-item h4 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--dark-text);
+            margin: 2px 0 8px;
+            line-height: 1.4;
+        }
+
+        .cleanse-benefits {
+            margin: 0 0 12px;
+            padding-left: 1.25rem;
+            color: var(--light-text);
+        }
+
+        .cleanse-benefits li {
+            margin-bottom: 6px;
+            line-height: 1.5;
+        }
+
+        .cleanse-benefits li:last-child {
+            margin-bottom: 0;
         }
 
         .detox-text-container p {
@@ -574,6 +610,12 @@
             .detox-text-container h3 {
                 font-size: 1.1rem;
             }
+            .cleanse-item h4 {
+                font-size: 1rem;
+            }
+            .cleanse-benefits {
+                padding-left: 1.15rem;
+            }
             .benefit-item {
                 padding: 20px;
             }
@@ -628,7 +670,7 @@
         <section class="detox-content" aria-label="Detox support">
             <div class="container">
                 <div class="detox-text-container">
-                    <p>Modern life exposes all of us to a lot: bacteria, viruses, and parasites we may pick up from food, water, and travel, and chemical buildup from pollution and everyday products. Your body is designed to handle much of this on its own. Detox and body cleanse support with Dr. Yasmin Harounian, L.Ac. is a gentle, whole-body approach, which may include acupuncture and cupping, for cleansing the body and supporting your body's natural processes. Many clients say they leave feeling lighter and clearer. Experiences vary. It is not a substitute for care from your medical doctor.</p>
+                    <p>Modern life exposes all of us to a lot: bacteria, viruses, and parasites we may pick up from food, water, and travel, and chemical buildup from pollution and everyday products. Your body is designed to handle much of this on its own. Detox and body cleanse support with Dr. Yasmin Harounian, L.Ac. is a gentle, whole-body approach, which may include acupuncture and cupping, for cleansing the body and supporting your body's natural processes. Many clients say they leave feeling lighter and clearer. Experiences vary.</p>
                 </div>
             </div>
         </section>
@@ -646,15 +688,81 @@
             <div class="container">
                 <h2 id="cleanse-title" class="section-title">Cleanse support</h2>
                 <div class="detox-text-container">
-                    <h3>Parasite cleanse support</h3>
-                    <p>Parasite cleanse support is a gentle, individualized cleanse with Dr. Yasmin Harounian, L.Ac. It is often paired with acupuncture and cupping to support your body's natural processes and cleansing the body.</p>
-                    <h3>Candida cleanse support</h3>
-                    <p>Candida cleanse support is guided by Dr. Yasmin Harounian, L.Ac. and stays calm and unhurried. The cleanse is individualized and may include acupuncture and cupping as part of cleansing the body.</p>
-                    <h3>Mold cleanse support</h3>
-                    <p>Mold cleanse support is a gentle cleanse paced with Dr. Yasmin Harounian, L.Ac. It is often paired with acupuncture and cupping to support your body's natural processes.</p>
-                    <h3>Fungus cleanse support</h3>
-                    <p>Fungus cleanse support is a wellness cleanse guided by Dr. Yasmin Harounian, L.Ac. It is gentle and individualized, and it may include acupuncture and cupping for cleansing the body.</p>
-                    <p>Cleanse support is a wellness offering. It does not diagnose or treat any condition. Please talk with your medical doctor before starting any cleanse, especially if you are pregnant, nursing, or take medication.</p>
+                    <div class="cleanse-item">
+                        <h3>Mold cleanse support</h3>
+                        <p>Mold cleanse support is a gentle cleanse paced with Dr. Yasmin Harounian, L.Ac. It is often paired with acupuncture and cupping to support your body's natural processes.</p>
+                        <h4>You may notice</h4>
+                        <p>During and after this cleanse, you may notice:</p>
+                        <ul class="cleanse-benefits">
+                            <li>A clearer, less foggy head</li>
+                            <li>More steady energy through the day</li>
+                            <li>Sharper focus through the day</li>
+                            <li>Calmer, more restful sleep</li>
+                            <li>Stronger immunity</li>
+                            <li>Feeling calmer and more grounded</li>
+                        </ul>
+                        <p>Every body is different, and what you notice is your own.</p>
+                    </div>
+                    <div class="cleanse-item">
+                        <h3>Fungus cleanse support</h3>
+                        <p>Fungus cleanse support is a wellness cleanse guided by Dr. Yasmin Harounian, L.Ac. It is gentle and individualized, and it may include acupuncture and cupping for cleansing the body.</p>
+                        <h4>You may notice</h4>
+                        <p>During and after this cleanse, you may notice:</p>
+                        <ul class="cleanse-benefits">
+                            <li>More comfortable digestion, with less bloating</li>
+                            <li>Skin that looks and feels fresher</li>
+                            <li>Feeling lighter in your body</li>
+                            <li>A brighter, steadier mood</li>
+                            <li>Less inflammation</li>
+                            <li>Waking up more refreshed</li>
+                        </ul>
+                        <p>Every body is different, and what you notice is your own.</p>
+                    </div>
+                    <div class="cleanse-item">
+                        <h3>Heavy Metal Detox</h3>
+                        <p>Heavy Metal Detox support is a gentle, individualized cleanse with Dr. Yasmin Harounian, L.Ac. It starts with acupuncture and may include cupping, to support your body's natural processes as it clears the everyday buildup we all pick up from pollution, water, and household products.</p>
+                        <h4>You may notice</h4>
+                        <p>During and after this cleanse, you may notice:</p>
+                        <ul class="cleanse-benefits">
+                            <li>Sharper focus through the day</li>
+                            <li>A clearer, less foggy head</li>
+                            <li>More steady energy through the day</li>
+                            <li>Feeling calmer and more grounded</li>
+                            <li>Less inflammation</li>
+                            <li>Skin that looks and feels fresher</li>
+                        </ul>
+                        <p>Every body is different, and what you notice is your own.</p>
+                    </div>
+                    <div class="cleanse-item">
+                        <h3>Candida Cleanse</h3>
+                        <p>Candida cleanse support is a gentle, individualized cleanse with Dr. Yasmin Harounian, L.Ac. It starts with acupuncture and may include cupping and Nutritional Guidance, to support your body's natural balance and more comfortable digestion.</p>
+                        <h4>You may notice</h4>
+                        <p>During and after this cleanse, you may notice:</p>
+                        <ul class="cleanse-benefits">
+                            <li>More comfortable digestion, with less bloating</li>
+                            <li>Feeling lighter in your body</li>
+                            <li>A brighter, steadier mood</li>
+                            <li>Stronger immunity</li>
+                            <li>Calmer, more restful sleep</li>
+                            <li>More steady energy through the day</li>
+                        </ul>
+                        <p>Every body is different, and what you notice is your own.</p>
+                    </div>
+                    <div class="cleanse-item">
+                        <h3>Parasite Cleanse</h3>
+                        <p>Parasite cleanse support is a gentle, individualized cleanse with Dr. Yasmin Harounian, L.Ac. It starts with acupuncture and may include cupping and Nutritional Guidance, to support your body's natural processes and more comfortable digestion.</p>
+                        <h4>You may notice</h4>
+                        <p>During and after this cleanse, you may notice:</p>
+                        <ul class="cleanse-benefits">
+                            <li>More comfortable digestion, with less bloating</li>
+                            <li>Feeling lighter in your body</li>
+                            <li>Waking up more refreshed</li>
+                            <li>Less inflammation</li>
+                            <li>Stronger immunity</li>
+                            <li>Feeling calmer and more grounded</li>
+                        </ul>
+                        <p>Every body is different, and what you notice is your own.</p>
+                    </div>
                 </div>
             </div>
         </section>
@@ -663,10 +771,9 @@
             <div class="container">
                 <h2 id="nutrition-title" class="section-title">Nutritional Guidance</h2>
                 <div class="detox-text-container">
-                    <p>Acupuncture is at the heart of what Dr. Yasmin Harounian, L.Ac. offers at her Westwood office. Nutritional Guidance adds simple, everyday ideas about food and eating habits that fit alongside your acupuncture care. The guidance is general and practical, not a meal plan for a medical condition.</p>
-                    <p>You and Dr. Yasmin Harounian, L.Ac. talk about what you eat now, your daily routine, and the goals you have in mind. She shares general suggestions you can try at home, such as meal timing, variety, and simple habits, and answers your questions along the way. If a nutrition visit happens on the same day as acupuncture, your acupuncture session comes first.</p>
+                    <p>Acupuncture is at the heart of what Dr. Yasmin Harounian, L.Ac. offers at her Westwood office. Nutritional Guidance adds food and eating habit guidance that fits alongside your acupuncture care. Your guidance is specific to you, built around what your body needs and how you live.</p>
+                    <p>You and Dr. Yasmin Harounian, L.Ac. talk about what you eat now, your daily routine, and the goals you have in mind. She shares suggestions made for you to try at home, such as meal timing, variety, and simple habits, and answers your questions along the way. If a Nutritional Guidance visit happens on the same day as acupuncture, your acupuncture session comes first.</p>
                     <p>Acupuncture is the core of your care, and Nutritional Guidance supports it with small, steady choices you make between visits. Many patients find that talking about food helps them feel more in tune with the goals they bring to acupuncture.</p>
-                    <p>Please check with your medical doctor before making changes to your diet, especially if you have a health condition or take medication.</p>
                 </div>
             </div>
         </section>
@@ -678,7 +785,6 @@
                     <p>Acupuncture comes first at Acupuncture Stem Cell, and Herbology is Chinese herbal support that can be added alongside it.</p>
                     <p>You sit down with Dr. Yasmin Harounian, L.Ac. and talk about your health history, your daily routine, and what you would like support with. She then explains how to take your herbs at home. Patients order their herbs online from wherever they prefer.</p>
                     <p>Acupuncture is a hands-on visit at the office, and herbal support is something you continue at home between visits. Many patients use both, with acupuncture as the foundation and herbs as an added layer of support.</p>
-                    <p>Herbal support works alongside your medical care, not in place of it. Please check with your medical doctor before starting any herbs, especially if you take medication, are pregnant, or are nursing.</p>
                 </div>
             </div>
         </section>
