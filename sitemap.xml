@@ -126,4 +126,22 @@
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
+    <url>
+        <loc>https://acupuncturestemcell.com/blog</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://acupuncturestemcell.com/blog/told-youre-fine-but-dont-feel-fine</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://acupuncturestemcell.com/blog/looking-underneath-pain-anxiety-digestion</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
 </urlset>
