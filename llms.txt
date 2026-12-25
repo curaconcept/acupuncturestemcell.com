@@ -16,6 +16,7 @@ We do not offer stem cell injections or stem cell therapy. We follow the science
 - Email: AcuStem@gmail.com
 - Hours: Monday to Thursday: 9:00 AM to 7:00 PM, Friday: 9:00 AM to 2:00 PM, Saturday and Sunday: Closed
 - Book online (Calendly): https://calendly.com/acustem/dr-yasmin-harounian-lac-appointments (and https://acupuncturestemcell.com/schedule-appointments)
+- Payment: private cash-pay practice. HSA and FSA cards accepted at the visit. Superbills provided for out-of-network PPO reimbursement. Details: https://acupuncturestemcell.com/insurance
 
 ## Approach
 
@@ -52,6 +53,7 @@ Live page URLs do not use a .html extension. The homepage is https://acupuncture
 - https://acupuncturestemcell.com/
 - https://acupuncturestemcell.com/Aboutus
 - https://acupuncturestemcell.com/schedule-appointments
+- https://acupuncturestemcell.com/insurance: Out-of-Network PPO, Superbills, and HSA/FSA Cards
 - https://acupuncturestemcell.com/acupunctureservice
 - https://acupuncturestemcell.com/electro
 - https://acupuncturestemcell.com/cupping
