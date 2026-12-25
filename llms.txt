@@ -72,6 +72,10 @@ Live page URLs do not use a .html extension. The homepage is https://acupuncture
 - https://acupuncturestemcell.com/acupuncture-for-pain
 - https://acupuncturestemcell.com/acupuncture-for-fertility
 - https://acupuncturestemcell.com/acupuncture-for-menopause: Menopause acupuncture in Los Angeles with Dr. Yasmin Harounian, L.Ac. Focused, one-on-one support for menopause and hormonal shifts, welcoming patients from Brentwood, Santa Monica, Beverly Hills, Century City, and Westwood.
+- https://acupuncturestemcell.com/acupuncture-for-depression: Depression acupuncture in Los Angeles with Dr. Yasmin Harounian, L.Ac. Focused, one-on-one support for low mood, welcoming patients from Brentwood, Santa Monica, Beverly Hills, Century City, and Westwood.
+- https://acupuncturestemcell.com/acupuncture-for-pregnancy-support: Pregnancy support acupuncture in Los Angeles with Dr. Yasmin Harounian, L.Ac. Focused, one-on-one care for each stage of pregnancy, welcoming patients from Brentwood, Santa Monica, Beverly Hills, Century City, and Westwood.
+- https://acupuncturestemcell.com/acupuncture-for-autoimmune-support: Autoimmune support acupuncture in Los Angeles with Dr. Yasmin Harounian, L.Ac. Focused, one-on-one care to support comfort and help manage symptoms, welcoming patients from Brentwood, Santa Monica, Beverly Hills, Century City, and Westwood.
+- https://acupuncturestemcell.com/acupuncture-for-digestion-support: Digestion support acupuncture in Los Angeles with Dr. Yasmin Harounian, L.Ac. Focused, one-on-one care for bloating, irregular digestion, and gut discomfort, welcoming patients from Brentwood, Santa Monica, Beverly Hills, Century City, and Westwood.
 - https://acupuncturestemcell.com/research
 - https://acupuncturestemcell.com/blog
 - https://acupuncturestemcell.com/blog/told-youre-fine-but-dont-feel-fine
