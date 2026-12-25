@@ -454,6 +454,53 @@
             flex-wrap: wrap;
             line-height: 1.3;
         }
+
+        .focus-areas {
+            background-color: var(--background-grey);
+        }
+
+        .focus-areas-intro {
+            max-width: 700px;
+            margin: 0 auto 40px auto;
+            text-align: center;
+            color: var(--light-text);
+        }
+
+        .focus-areas-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 24px;
+        }
+
+        .focus-area-card {
+            display: block;
+            border: 1px solid var(--border-color);
+            padding: 30px;
+            text-align: center;
+            border-radius: 8px;
+            text-decoration: none;
+            color: inherit;
+            background-color: var(--background-light);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+
+        .focus-area-card:hover,
+        .focus-area-card:focus {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            border-color: var(--primary-green);
+        }
+
+        .focus-area-card h3 {
+            font-size: 1.3rem;
+            color: var(--primary-green);
+            margin-bottom: 12px;
+        }
+
+        .focus-area-card p {
+            color: var(--light-text);
+            margin: 0;
+        }
         
         .services-grid {
             display: grid;
@@ -707,7 +754,8 @@
                 grid-template-columns: 1fr;
                 gap: 20px;
             }
-            .appointment-card {
+            .appointment-card,
+            .focus-area-card {
                 padding: 20px;
             }
             .map-placeholder iframe {
@@ -963,6 +1011,47 @@
             </div>
         </section>
 
+        <section class="focus-areas" aria-labelledby="focus-areas-title">
+            <div class="container">
+                <h2 id="focus-areas-title" class="section-title">Focus Areas</h2>
+                <p class="focus-areas-intro">Focused, one-on-one acupuncture with Dr. Yasmin Harounian, L.Ac. Together, we look beyond the surface symptoms. Choose a focus area to read more.</p>
+                <div class="focus-areas-grid">
+                    <a class="focus-area-card" href="/acupuncture-for-pain">
+                        <h3>Pain</h3>
+                        <p>Focused, one-on-one acupuncture with Dr. Yasmin Harounian, L.Ac. to support relief and help you manage pain. Together, we look beyond the surface symptoms.</p>
+                    </a>
+                    <a class="focus-area-card" href="/acupuncture-for-anxiety">
+                        <h3>Anxiety</h3>
+                        <p>Focused, one-on-one acupuncture with Dr. Yasmin Harounian, L.Ac. to support a calmer nervous system and help you manage anxiety. Together, we look beyond the surface symptoms.</p>
+                    </a>
+                    <a class="focus-area-card" href="/acupuncture-for-depression">
+                        <h3>Depression</h3>
+                        <p>Focused, one-on-one acupuncture with Dr. Yasmin Harounian, L.Ac. to support mood and help you manage depression symptoms, alongside your medical care. Together, we look beyond the surface symptoms.</p>
+                    </a>
+                    <a class="focus-area-card" href="/acupuncture-for-fertility">
+                        <h3>Infertility</h3>
+                        <p>Focused, one-on-one acupuncture with Dr. Yasmin Harounian, L.Ac. to support fertility care alongside your specialist. Together, we look beyond the surface symptoms.</p>
+                    </a>
+                    <a class="focus-area-card" href="/acupuncture-for-pregnancy-support">
+                        <h3>Pregnancy Support</h3>
+                        <p>Focused, one-on-one acupuncture with Dr. Yasmin Harounian, L.Ac. to support you through pregnancy, in coordination with your OB/GYN or midwife. Together, we look beyond the surface symptoms.</p>
+                    </a>
+                    <a class="focus-area-card" href="/acupuncture-for-autoimmune-support">
+                        <h3>Autoimmune Support</h3>
+                        <p>Focused, one-on-one acupuncture with Dr. Yasmin Harounian, L.Ac. to support comfort and help you manage autoimmune symptoms, alongside your physician. Together, we look beyond the surface symptoms.</p>
+                    </a>
+                    <a class="focus-area-card" href="/acupuncture-for-digestion-support">
+                        <h3>Digestion Support</h3>
+                        <p>Focused, one-on-one acupuncture with Dr. Yasmin Harounian, L.Ac. to support digestion and help you manage gut symptoms. Together, we look beyond the surface symptoms.</p>
+                    </a>
+                    <a class="focus-area-card" href="/acupuncture-for-menopause">
+                        <h3>Menopause and Hormonal Balance</h3>
+                        <p>Focused, one-on-one acupuncture with Dr. Yasmin Harounian, L.Ac. to support sleep, energy, mood, and hormonal balance through menopause. Together, we look beyond the surface symptoms.</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
         <section class="insurance" aria-labelledby="insurance-title">
             <div class="container">
                 <h2 id="insurance-title" class="section-title">Out-of-Network PPO, Superbills, and HSA/FSA Cards</h2>
@@ -1045,7 +1134,11 @@
                 <p>
                     <a href="/acupuncture-for-anxiety" style="color:#67b74c;text-decoration:none;margin:0 8px;font-weight:700;">Acupuncture for Anxiety</a>
                     <a href="/acupuncture-for-pain" style="color:#67b74c;text-decoration:none;margin:0 8px;font-weight:700;">Acupuncture for Pain</a>
+                    <a href="/acupuncture-for-depression" style="color:#67b74c;text-decoration:none;margin:0 8px;font-weight:700;">Acupuncture for Depression</a>
                     <a href="/acupuncture-for-fertility" style="color:#67b74c;text-decoration:none;margin:0 8px;font-weight:700;">Acupuncture for Fertility</a>
+                    <a href="/acupuncture-for-pregnancy-support" style="color:#67b74c;text-decoration:none;margin:0 8px;font-weight:700;">Acupuncture for Pregnancy Support</a>
+                    <a href="/acupuncture-for-autoimmune-support" style="color:#67b74c;text-decoration:none;margin:0 8px;font-weight:700;">Acupuncture for Autoimmune Support</a>
+                    <a href="/acupuncture-for-digestion-support" style="color:#67b74c;text-decoration:none;margin:0 8px;font-weight:700;">Acupuncture for Digestion Support</a>
                     <a href="/acupuncture-for-menopause" style="color:#67b74c;text-decoration:none;margin:0 8px;font-weight:700;">Acupuncture for Menopause</a>
                     <a href="/research" style="color:#67b74c;text-decoration:none;margin:0 8px;font-weight:700;">Research</a>
                     <a href="/blog" style="color:#67b74c;text-decoration:none;margin:0 8px;font-weight:700;">Blog</a>
