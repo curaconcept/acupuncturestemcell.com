@@ -70,3 +70,6 @@ Live page URLs do not use a .html extension. The homepage is https://acupuncture
 - https://acupuncturestemcell.com/acupuncture-for-pain
 - https://acupuncturestemcell.com/acupuncture-for-fertility
 - https://acupuncturestemcell.com/research
+- https://acupuncturestemcell.com/blog
+- https://acupuncturestemcell.com/blog/told-youre-fine-but-dont-feel-fine
+- https://acupuncturestemcell.com/blog/looking-underneath-pain-anxiety-digestion
