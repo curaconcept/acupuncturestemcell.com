@@ -1,6 +1,10 @@
 # Acupuncture Stem Cell
 
-Acupuncture Stem Cell is our brand name. It reflects Dr. Yasmin Harounian, L.Ac.'s focus on using acupuncture to support your body's own natural renewal. No stem cell injections or stem cell treatments are offered.
+Acupuncture Stem Cell is our brand name. It reflects Dr. Yasmin Harounian, L.Ac.'s focus on using acupuncture to support your body's own natural renewal.
+
+Together, we look beyond the surface symptoms.
+
+We do not offer stem cell injections or stem cell therapy. We follow the science of acupuncture and the body's own healing systems.
 
 ## Practice
 
@@ -10,12 +14,31 @@ Acupuncture Stem Cell is our brand name. It reflects Dr. Yasmin Harounian, L.Ac.
 - Phone: (310) 739-5866
 - Hours: Monday to Thursday: 9:00 AM to 7:00 PM, Friday: 9:00 AM to 2:00 PM, Saturday and Sunday: Closed
 - Booking: by phone or https://acupuncturestemcell.com/schedule-appointments
+- Calendly: https://calendly.com/acustem/dr-yasmin-harounian-lac-appointments
+
+## Approach
+
+Together, we look beyond the surface symptoms. Dr. Yasmin Harounian, L.Ac. looks at what may be underneath, including:
+
+- the food your body reacts to
+- bacterial, viral, fungal, and parasitic stressors
+- toxic and inflammatory load
+- heavy metal load
+- scar tissue
+- old trauma your body still carries
+- nutrient deficiencies
+
+Then she uses focused, one-on-one acupuncture to support the body's own ability to recover.
 
 ## Services
 
-Acupuncture comes first. Focus areas: pain, anxiety, depression, infertility, pregnancy support, autoimmune support, digestion support.
+Acupuncture comes first. Focus areas: pain, anxiety, depression, infertility, pregnancy support, autoimmune support, digestion support, and menopause and hormonal shifts.
 
-Descriptions use support and relief wording. The practice does not claim to cure any condition.
+Descriptions use support and relief wording.
+
+## Neighborhoods served
+
+The sole office is at 10940 Wilshire Blvd, Suite 710, Los Angeles, CA 90024, in Westwood. Patients from Brentwood, Santa Monica, Century City, and Beverly Hills are welcome to travel to this Westwood office. There is no office in Brentwood, Santa Monica, Century City, or Beverly Hills.
 
 ## House call areas
 
@@ -38,3 +61,11 @@ Live page URLs do not use a .html extension. The homepage is https://acupuncture
 - https://acupuncturestemcell.com/Conditionstreated
 - https://acupuncturestemcell.com/testimonials
 - https://acupuncturestemcell.com/westwood-acupuncture
+- https://acupuncturestemcell.com/brentwood-acupuncture
+- https://acupuncturestemcell.com/santa-monica-acupuncture
+- https://acupuncturestemcell.com/century-city-acupuncture
+- https://acupuncturestemcell.com/beverly-hills-acupuncture
+- https://acupuncturestemcell.com/acupuncture-for-anxiety
+- https://acupuncturestemcell.com/acupuncture-for-pain
+- https://acupuncturestemcell.com/acupuncture-for-fertility
+- https://acupuncturestemcell.com/research
