@@ -23,9 +23,9 @@ Beverly Hills, Westlake Village, Calabasas, Brentwood, Santa Monica, Bel Air, We
 
 ## Pages
 
-Live page URLs do not use a .html extension. https://acupuncturestemcell.com/ redirects to https://acupuncturestemcell.com/home.
+Live page URLs do not use a .html extension. The homepage is https://acupuncturestemcell.com/.
 
-- https://acupuncturestemcell.com/home
+- https://acupuncturestemcell.com/
 - https://acupuncturestemcell.com/Aboutus
 - https://acupuncturestemcell.com/schedule-appointments
 - https://acupuncturestemcell.com/acupunctureservice
